@@ -61,7 +61,7 @@ Fixed four-tool vocabulary over saved or hand-written transcripts. Not included:
 
 ## Source pack
 
-The same code, packaged with the fixtures as a zip: **[Gumroad, $25](https://vedovino.gumroad.com/l/zdwyic)**. Everything in it that is code is already free in this repo.
+The same code, packaged with the fixtures as a zip: **[Gumroad, $25](https://vedovino.gumroad.com/l/zdwyic?utm_source=github&utm_medium=readme&utm_campaign=agent-turn-delta-debugger)**. Everything in it that is code is already free in this repo.
 
 ## License
 
